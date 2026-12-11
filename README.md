@@ -196,10 +196,10 @@ Streaming speech features drive a custom **1.36M-parameter causal behaviour mode
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ehtisham5618&show_icons=true&hide_border=true&theme=radical&bg_color=0f0c29&title_color=A78BFA&icon_color=A78BFA&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ehtisham5618&layout=compact&hide_border=true&theme=radical&bg_color=0f0c29&title_color=A78BFA&langs_count=8" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ehtisham5618&show_icons=true&hide_border=true&bg_color=0f0c29&title_color=A78BFA&icon_color=A78BFA&text_color=E2E8F0&ring_color=A78BFA&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ehtisham5618&layout=compact&hide_border=true&bg_color=0f0c29&title_color=A78BFA&text_color=E2E8F0&langs_count=8" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=ehtisham5618&hide_border=true&background=0f0c29&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=ehtisham5618&hide_border=true&background=0f0c29&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=A78BFA&dates=CBD5E1&stroke=302b63" alt="GitHub streak" />
 
 </div>
 
@@ -207,10 +207,7 @@ Streaming speech features drive a custom **1.36M-parameter causal behaviour mode
 
 <div align="center">
 
-### 💬 Let's build something together
-
-I'm open to **AI/ML internships, research collaborations** and ambitious GenAI projects.<br>
-Message me on **[LinkedIn](https://www.linkedin.com/in/ehtisham-abid-4585922a0)**. If something here helps you, a ⭐ is appreciated.
+⭐ **If you find any of these projects useful, a star is appreciated.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
 
